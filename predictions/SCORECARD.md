@@ -2,7 +2,7 @@
 
 Updated 2026-12-07. Model frozen on 2026-11-12. Game grading checks recorded prediction times precede tip-off; timestamps alone do not independently prove publication or input availability.
 
-## Games: 157 graded of 1000 goal (0 pending)
+## Games: 157 graded of 1000 goal (4 pending)
 
 Invalid game predictions excluded: 0.
 
