@@ -2,18 +2,18 @@
 
 Updated 2026-12-10. Model frozen on 2026-11-12. Game grading checks recorded prediction times precede tip-off; timestamps alone do not independently prove publication or input availability.
 
-## Games: 163 graded of 1000 goal (13 pending)
+## Games: 165 graded of 1000 goal (11 pending)
 
 Invalid game predictions excluded: 0.
 
-- **Accuracy: 66.9%** (95% Wilson interval 59.3%–73.6%; assumes independent trials)
+- **Accuracy: 66.7%** (95% Wilson interval 59.2%–73.4%; assumes independent trials)
 - Always picking the home team: 50.9%
-- Log loss: 0.665 (lower is better; a coin flip is 0.693)
+- Log loss: 0.668 (lower is better; a coin flip is 0.693)
 
 | Model's confidence | Games | Picks won |
 |---|---|---|
-| 50%–60% | 45 | 73.3% |
-| 60%–70% | 40 | 60.0% |
+| 50%–60% | 46 | 73.9% |
+| 60%–70% | 41 | 58.5% |
 | 70%–80% | 53 | 62.3% |
 | 80%–100% | 25 | 76.0% |
 
@@ -21,7 +21,7 @@ Invalid game predictions excluded: 0.
 
 - **Average miss: model 5.10 pts vs season average 5.18 pts** (same 2087 player-games)
 - Scored over the prediction: 53.1% (about 50% means the median is right)
-- Players who didn't play (void): 117
+- Players who didn't play (void): 142
 
 | Version | Player-games | Average miss | Scored over the prediction |
 |---|---|---|---|
