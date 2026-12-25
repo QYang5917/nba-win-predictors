@@ -2,31 +2,31 @@
 
 Updated 2026-12-25. Model frozen on 2026-11-12. Game grading checks recorded prediction times precede tip-off; timestamps alone do not independently prove publication or input availability.
 
-## Games: 273 graded of 1000 goal (5 pending)
+## Games: 274 graded of 1000 goal (4 pending)
 
 Invalid game predictions excluded: 0.
 
-- **Accuracy: 64.1%** (95% Wilson interval 58.3%–69.6%; assumes independent trials)
-- Always picking the home team: 49.5%
-- Log loss: 0.668 (lower is better; a coin flip is 0.693)
+- **Accuracy: 64.2%** (95% Wilson interval 58.4%–69.7%; assumes independent trials)
+- Always picking the home team: 49.3%
+- Log loss: 0.667 (lower is better; a coin flip is 0.693)
 
 | Model's confidence | Games | Picks won |
 |---|---|---|
 | 50%–60% | 79 | 65.8% |
-| 60%–70% | 75 | 56.0% |
+| 60%–70% | 76 | 56.6% |
 | 70%–80% | 75 | 64.0% |
 | 80%–100% | 44 | 75.0% |
 
-## Player points: 3485 graded
+## Player points: 3497 graded
 
-- **Average miss: model 5.08 pts vs season average 5.18 pts** (same 3485 player-games)
+- **Average miss: model 5.08 pts vs season average 5.19 pts** (same 3497 player-games)
 - Scored over the prediction: 52.2% (about 50% means the median is right)
 - Players who didn't play (void): 220
 
 | Version | Player-games | Average miss | Scored over the prediction |
 |---|---|---|---|
 | v1 (frozen 2026-11-12) | 599 | 5.27 pts | 57.9% |
-| v1.1 (frozen model, lineup fix 2026-11-19) | 2886 | 5.04 pts | 51.0% |
+| v1.1 (frozen model, lineup fix 2026-11-19) | 2898 | 5.04 pts | 51.0% |
 
 Until November 19, 2026 the live run fed the points model too many players per team, which made its predictions about 1 point too low. Predictions labelled v1.1 use the same frozen model with that fixed.
 
