@@ -20,13 +20,13 @@ Invalid game predictions excluded: 0.
 ## Player points: 3560 graded
 
 - **Average miss: model 5.09 pts vs season average 5.19 pts** (same 3560 player-games)
-- Scored over the prediction: 52.1% (about 50% means the median is right)
+- Scored over the prediction: 52.2% (about 50% means the median is right)
 - Players who didn't play (void): 224
 
 | Version | Player-games | Average miss | Scored over the prediction |
 |---|---|---|---|
 | v1 (frozen 2026-11-12) | 599 | 5.27 pts | 57.9% |
-| v1.1 (frozen model, lineup fix 2026-11-19) | 2961 | 5.05 pts | 50.9% |
+| v1.1 (frozen model, lineup fix 2026-11-19) | 2961 | 5.06 pts | 51.0% |
 
 Until November 19, 2026 the live run fed the points model too many players per team, which made its predictions about 1 point too low. Predictions labelled v1.1 use the same frozen model with that fixed.
 
