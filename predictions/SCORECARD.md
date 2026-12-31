@@ -1,32 +1,32 @@
 # Live prediction scorecard
 
-Updated 2026-12-30. Model frozen on 2026-11-12. Game grading checks recorded prediction times precede tip-off; timestamps alone do not independently prove publication or input availability.
+Updated 2026-12-31. Model frozen on 2026-11-12. Game grading checks recorded prediction times precede tip-off; timestamps alone do not independently prove publication or input availability.
 
-## Games: 311 graded of 1000 goal (6 pending)
+## Games: 317 graded of 1000 goal (0 pending)
 
 Invalid game predictions excluded: 0.
 
-- **Accuracy: 65.9%** (95% Wilson interval 60.5%–71.0%; assumes independent trials)
-- Always picking the home team: 50.8%
-- Log loss: 0.659 (lower is better; a coin flip is 0.693)
+- **Accuracy: 66.2%** (95% Wilson interval 60.9%–71.2%; assumes independent trials)
+- Always picking the home team: 51.1%
+- Log loss: 0.655 (lower is better; a coin flip is 0.693)
 
 | Model's confidence | Games | Picks won |
 |---|---|---|
-| 50%–60% | 89 | 68.5% |
-| 60%–70% | 90 | 56.7% |
-| 70%–80% | 83 | 67.5% |
-| 80%–100% | 49 | 75.5% |
+| 50%–60% | 90 | 68.9% |
+| 60%–70% | 91 | 57.1% |
+| 70%–80% | 85 | 67.1% |
+| 80%–100% | 51 | 76.5% |
 
-## Player points: 3963 graded
+## Player points: 4033 graded
 
-- **Average miss: model 5.07 pts vs season average 5.18 pts** (same 3963 player-games)
-- Scored over the prediction: 52.3% (about 50% means the median is right)
-- Players who didn't play (void): 245
+- **Average miss: model 5.06 pts vs season average 5.17 pts** (same 4033 player-games)
+- Scored over the prediction: 52.2% (about 50% means the median is right)
+- Players who didn't play (void): 255
 
 | Version | Player-games | Average miss | Scored over the prediction |
 |---|---|---|---|
 | v1 (frozen 2026-11-12) | 599 | 5.27 pts | 57.9% |
-| v1.1 (frozen model, lineup fix 2026-11-19) | 3364 | 5.03 pts | 51.2% |
+| v1.1 (frozen model, lineup fix 2026-11-19) | 3434 | 5.03 pts | 51.2% |
 
 Until November 19, 2026 the live run fed the points model too many players per team, which made its predictions about 1 point too low. Predictions labelled v1.1 use the same frozen model with that fixed.
 
